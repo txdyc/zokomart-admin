@@ -1,0 +1,6 @@
+{
+  "name": "ZokoMart Admin",
+  "description": "Platform operations console for the ZokoMart admin MVP, covering dashboard, products, merchants, categories, and orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
